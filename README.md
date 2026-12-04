@@ -17,11 +17,11 @@
 ## Projects worth cheking out:
 
 ### 
-- [Backend Exam (Replica of facebook's messenger, pre-AI)](https://github.com/kristiania-pgr209-2022/pg209exam-sebastiannordby)
-- [Smidig Prosjekt Exam (Cooking app prototype for a company named Chew, pre-ai)](https://github.com/bilalStudy/ChewTestApplication)
-- [Devops Exam, pre-ai](https://github.com/Matsjohaa/Devops-Exam)
-- [Unity Exam (video), pre-ai](https://www.youtube.com/watch?v=H_YeUJwItAM)
-- [Web and API Design Exam, pre-ai](https://github.com/Matsjohaa/pg6301-reexam-Matsjohaa)
+- [Backend Exam (Replica of facebook's messenger)](https://github.com/kristiania-pgr209-2022/pg209exam-sebastiannordby)
+- [Smidig Prosjekt Exam (Cooking app prototype for a company named Chew](https://github.com/bilalStudy/ChewTestApplication)
+- [Devops Exam](https://github.com/Matsjohaa/Devops-Exam)
+- [Unity Exam (video)](https://www.youtube.com/watch?v=H_YeUJwItAM)
+- [Web and API Design Exam](https://github.com/Matsjohaa/pg6301-reexam-Matsjohaa)
 - [CNN-LSTM Solar Power Forecasting Model](https://github.com/Matsjohaa/ACIT4620-exam)
 - [Swarm Intelligence & RL Algorithms](https://github.com/Matsjohaa/ACIT4610-exam)
 - [Smart Doorbell (with facial recognition)](https://github.com/Matsjohaa/smart_doorbell)

@@ -25,3 +25,6 @@
 - [CNN-LSTM Solar Power Forecasting Model](https://github.com/Matsjohaa/ACIT4620-exam)
 - [Swarm Intelligence & RL Algorithms](https://github.com/Matsjohaa/ACIT4610-exam)
 - [Smart Doorbell (with facial recognition)](https://github.com/Matsjohaa/smart_doorbell)
+- [Baseline Neural Radience Field model (Nerf)](https://github.com/SebastianHaugen/ACIT4420-assignment2)
+- [Optimized Neural Radience Field model (Nerf)](https://github.com/SebastianHaugen/ACIT4030-NeRF-final)
+
